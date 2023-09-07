@@ -1,1 +1,3 @@
-Welcome to the loveloveshot-spring-boot wiki!
+# 🧸: Convention
+- [Convention](https://github.com/hot-gamza/loveloveshot-spring-boot/wiki/Convention)
+
